@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Surprise 👀</title>
+
+<style>
+body{
+  font-family: Arial;
+  text-align:center;
+  background:#fdfaf5;
+  padding:30px;
+}
+
+img{
+  width:200px;
+  border-radius:20px;
+  margin:20px;
+}
+
+button{
+  padding:10px 20px;
+  margin:10px;
+  border:none;
+  border-radius:20px;
+  cursor:pointer;
+  background:#a67c52;
+  color:white;
+}
+
+input{
+  padding:10px;
+  border-radius:10px;
+  border:1px solid #ccc;
+}
+
+.hidden{display:none;}
+</style>
+</head>
+
+<body>
+
+<h1>Thanksuuuuuuuu! 😇✨</h1>
+
+<img src="img2.jpeg">
+
+<br>
+
+<button onclick="showInput()">Click here to see the surpriceeeee! 🤗</button>
+
+<div id="inputBox" class="hidden">
+
+  <p>
+  Enter the name of the book that you have read recentlyyy  
+  to cheeee the surfricee 📖✨
+(👉:enter without caps and spaces like helloworld!)
+  </p>
+
+  <input type="text" id="bookName" placeholder="Enter book name">
+  <br>
+
+  <button onclick="checkBook()">Submit</button>
+
+</div>
+
+<p id="result"></p>
+
+<script>
+
+function showInput(){
+  document.getElementById("inputBox").classList.remove("hidden");
+}
+
+function checkBook(){
+  let input=document.getElementById("bookName").value.toLowerCase();
+
+  if(input==="athousandsplendidsuns"){
+    document.getElementById("result").innerHTML="Opening your surprise... 📖✨";
+
+    // DOWNLOAD PDF
+    let link=document.createElement("a");
+    link.href="https://raw.githubusercontent.com/luckybunnytharun/happybookday/main/book.pdf";
+    link.download="book.pdf";
+    link.click();
+
+  }else{
+    document.getElementById("result").innerHTML="Achooooo😭...Hint:Book having word like 1K😁 ";
+  }
+}
+
+</script>
+
+</body>
+</html>

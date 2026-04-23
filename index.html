@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Book Day 📖</title>
+
+<style>
+body{
+  font-family: Arial;
+  text-align:center;
+  background:#fdfaf5;
+  padding:30px;
+}
+
+img{
+  width:180px;
+  border-radius:20px;
+  margin:20px;
+}
+
+button{
+  padding:10px 20px;
+  margin:10px;
+  border:none;
+  border-radius:20px;
+  cursor:pointer;
+}
+
+.yes{background:#a67c52;color:white;}
+.no{background:#ddd;}
+</style>
+</head>
+
+<body>
+
+<h1>Happy Book Day Mannn! 📖✨</h1>
+
+<p>
+🌍 World Book Day is celebrated on April 23rd every year. 📚  
+It was established by UNESCO in 1995 to promote reading.  
+✨ People celebrate books and stories.
+</p>
+
+<p>A tiny Book Day surprise for you — hope you like it... 📖</p>
+
+<p>Are you ready to see the surprise?🙂</p>
+
+<img src="img1.jpeg">
+
+<br>
+
+<button class="yes" onclick="goNext()">Yessuuuu 🤩</button>
+<button class="no" onclick="noClick()">Nopeuhhhh 🙃</button>
+
+<p id="msg"></p>
+
+<script>
+function goNext(){
+  window.location.href="next.html";
+}
+
+function noClick(){
+  window.location.href = "no1.html";
+}
+</script>
+
+</body>
+</html>
